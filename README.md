@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.anypayx.com"><img src="https://img.shields.io/badge/Anypay-Bitcoin%20%26%20Stablecoin%20Payments-00AB55?style=for-the-badge&labelColor=161C24" alt="Anypay" /></a>
-  <a href="https://github.com/anypay/walletbot"><img src="https://img.shields.io/badge/WalletBot-v1.10.0-00AB55?style=for-the-badge&labelColor=161C24" alt="WalletBot" /></a>
-  <a href="https://brew.sh"><img src="https://img.shields.io/badge/Homebrew-macOS-FBB040?style=for-the-badge&labelColor=161C24" alt="Homebrew" /></a>
-  <a href="https://github.com/anypay/homebrew-walletbot/blob/main/walletbot.rb"><img src="https://img.shields.io/badge/Formula-Ruby-CC342D?style=for-the-badge&labelColor=161C24" alt="Formula" /></a>
+  <a href="https://www.anypayx.com"><img src="https://img.shields.io/badge/Anypay-Bitcoin%20%26%20Stablecoin%20Payments-0077C0?style=for-the-badge&labelColor=161616" alt="Anypay" /></a>
+  <a href="https://github.com/anypay/walletbot"><img src="https://img.shields.io/badge/WalletBot-v1.10.0-0077C0?style=for-the-badge&labelColor=161616" alt="WalletBot" /></a>
+  <a href="https://brew.sh"><img src="https://img.shields.io/badge/Homebrew-macOS-FBB040?style=for-the-badge&labelColor=161616" alt="Homebrew" /></a>
+  <a href="https://github.com/anypay/homebrew-walletbot/blob/main/walletbot.rb"><img src="https://img.shields.io/badge/Formula-Ruby-CC342D?style=for-the-badge&labelColor=161616" alt="Formula" /></a>
 </p>
 
 <p align="center">
@@ -150,6 +150,6 @@ For licensing questions specific to WalletBot usage or distribution, refer to th
 ---
 
 <p align="center">
-  <a href="https://www.anypayx.com"><img src="https://raw.githubusercontent.com/anypay/anypayx.com/master/public/logo/logo_single.svg" alt="Anypay" width="56" /></a><br/>
+  <a href="https://www.anypayx.com"><img src="docs/assets/logo.svg" alt="Anypay" width="56" /></a><br/>
   <sub>Bitcoin &amp; Stablecoin Payments For Business · <a href="https://www.anypayx.com">anypayx.com</a> · <a href="https://x.com/xanypay">@xanypay</a></sub>
 </p>
